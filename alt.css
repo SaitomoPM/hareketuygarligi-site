@@ -1,0 +1,36 @@
+/* Filmden sonraki bölümler */
+#alt{--kagit:#f7f6f3;--murek:#171d2b;--ikinci:#4d5464;--cizgi:rgba(23,29,43,.16);position:relative;z-index:4;background:var(--kagit);color:var(--murek)}
+.altta nav{color:#171d2b;background:#f7f6f3;text-shadow:none}.altta nav b{opacity:1}.atla{position:fixed;z-index:9;left:1rem;top:-5rem;padding:.8rem 1.1rem;background:#f7f6f3;color:#171d2b}.atla:focus{top:1rem}
+#alt section{padding:clamp(5rem,10vw,9.5rem) clamp(1.25rem,5vw,4.5rem);scroll-margin-top:3.5rem}.ic{max-width:75rem;margin-inline:auto}
+#alt :is(h2,h3,p,dl,dd,ul){margin:0;padding:0}#alt :is(h2,h3){text-shadow:none}
+#alt h2{font:400 clamp(2.7rem,5.6vw,5rem)/1 'Cormorant Garamond','Young Serif',Georgia,serif;letter-spacing:-.005em;max-width:16ch}
+#alt h3{font:400 clamp(1.75rem,2.5vw,2.3rem)/1.12 'Cormorant Garamond','Young Serif',Georgia,serif;letter-spacing:0;text-wrap:balance}
+#alt p,#alt dd{color:var(--ikinci);text-wrap:pretty}.bas{font-size:clamp(1.12rem,1.5vw,1.3rem);line-height:1.55;max-width:36rem}
+.iki{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.5rem clamp(2rem,6vw,6rem);align-items:end}
+/* oyun */
+.oy{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2.5rem,6vw,6rem);align-items:center;margin-top:clamp(3rem,6vw,5.5rem)}
+.tel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.7rem,1.6vw,1.5rem);align-items:start}.tel img{display:block;width:100%;height:auto;border-radius:clamp(14px,2.1vw,30px);box-shadow:0 0 0 1px rgba(23,29,43,.12),0 24px 50px -18px rgba(23,29,43,.34)}.tel img:nth-child(2){margin-top:14%}.tel img:nth-child(3){margin-top:28%}
+.liste>*{padding:1.6rem 0;border-top:1px solid var(--cizgi)}.liste>:last-child{border-bottom:1px solid var(--cizgi)}.liste p{margin-top:.5rem!important}
+/* insanlar */
+.uc3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(2rem,4.5vw,4.5rem);margin-top:clamp(3rem,6vw,5rem)}.uc3 p{margin-top:.9rem!important}#insan{padding-top:0!important}
+/* firmalar: filmin gece penceresi */
+.koyu2{--ikinci:#c3c7d1;--cizgi:rgba(244,239,230,.2);background:#0b0f1a;color:#f4efe6}
+.kapak{position:relative;min-height:min(100vh,56rem);display:flex;align-items:flex-end;padding:0 clamp(1.25rem,5vw,4.5rem) clamp(3rem,6vw,5.5rem);background:#0b0f1a url(varlik/bina_yatay.webp) 60% 78%/cover;color:#f4efe6}.kapak::before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0b0f1a 1%,rgba(11,15,26,.66) 24%,rgba(11,15,26,0) 56%)}.kapak .ic{position:relative;width:100%}.kapak h2{max-width:23ch!important}
+#firma{padding-top:clamp(1rem,2vw,2rem)!important}.satir{list-style:none;margin-top:clamp(3rem,6vw,5rem)!important}.satir li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:.6rem clamp(2rem,6vw,6rem);padding:clamp(1.7rem,2.8vw,2.6rem) 0;border-top:1px solid var(--cizgi);align-items:baseline}.satir p{max-width:36rem}
+.not{margin-top:clamp(1.5rem,3vw,2.5rem)!important;max-width:44rem}
+.sezon{margin-top:clamp(4rem,8vw,7rem);padding-top:clamp(2rem,3.5vw,3rem);border-top:1px solid var(--cizgi)}.dort{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem clamp(1.5rem,3vw,3rem);margin-top:clamp(2rem,4vw,3.2rem)}.dort b{display:block;font-weight:600;margin-bottom:.45rem;color:#f4efe6}
+/* bugün, sorular */
+dl>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:.4rem 2rem;padding:1.35rem 0;border-top:1px solid var(--cizgi)}dl>div:last-child{border-bottom:1px solid var(--cizgi)}dt{font-weight:600}
+.ust2{align-items:start}#soru{padding-top:0!important}#soru dl{margin-top:clamp(2.5rem,5vw,4rem)}#soru dl>div{grid-template-columns:minmax(0,5fr) minmax(0,7fr);padding:1.7rem 0}#soru dt{font:400 clamp(1.4rem,1.9vw,1.7rem)/1.2 'Cormorant Garamond','Young Serif',Georgia,serif}#soru dd{max-width:40rem}
+/* iletişim: ateş başı */
+#iletisim{position:relative;background:#0b0f1a url(varlik/oba_yatay.webp) 70% 60%/cover;color:#f4efe6;--ikinci:#e2ded6;min-height:min(100vh,58rem);display:flex;align-items:center}#iletisim::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,12,22,.93),rgba(9,12,22,.76) 46%,rgba(9,12,22,.18))}#iletisim .ic{position:relative;width:100%}#iletisim .bas{margin-top:1.4rem}
+.sira{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1.8rem}.dug{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.4rem;border:1px solid rgba(244,239,230,.55);border-radius:3px;background:none;color:inherit;font:500 1rem/1.2 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .25s,color .25s}.dug:hover{background:rgba(244,239,230,.14)}.dolu{background:#f4efe6;color:#171d2b;border-color:#f4efe6}.dolu:hover{background:#fff}#eposta{font-weight:500;font-size:1.1rem;padding-inline:.4rem;overflow-wrap:anywhere}
+.paylas{margin-top:clamp(3rem,6vw,5rem)}#durum{min-height:1.6em;margin-top:.9rem!important}[hidden]{display:none!important}
+#alt footer{--ikinci:#c3c7d1;display:flex;flex-wrap:wrap;gap:.6rem 2rem;padding:1.8rem clamp(1.25rem,5vw,4.5rem);background:#0b0f1a;color:#c3c7d1;font-size:.95rem}footer a{color:inherit;text-underline-offset:.3em}footer p{margin-right:auto!important}
+@media (max-width:860px){.iki,.oy,.uc3,.satir li,#soru dl>div{grid-template-columns:minmax(0,1fr)}.dort{grid-template-columns:repeat(2,minmax(0,1fr))}.genis{display:none!important}.uc3{gap:0}.uc3>*{padding:1.6rem 0;border-top:1px solid var(--cizgi)}#iletisim::before{background:linear-gradient(0deg,rgba(9,12,22,.93),rgba(9,12,22,.74))}}
+@media (min-width:861px){.dar{display:none!important}}
+html:not(.altta) .dar.son,.altta .dar:not(.son){display:none}
+@media (max-width:480px){.dort,dl>div{grid-template-columns:minmax(0,1fr)}nav{gap:.95rem}.altta #ses{display:none}}
+@media (max-aspect-ratio:86/100){.kapak{background-image:url(varlik/bina_dikey.webp);background-position:50% 70%}#iletisim{background-image:url(varlik/oba_dikey.webp);background-position:50% 100%;align-items:flex-start;padding-bottom:62vh!important}#iletisim::before{background:linear-gradient(180deg,#0b0f1a 30%,rgba(11,15,26,.82) 56%,rgba(11,15,26,0) 82%)}}
+/* film çizilemezse ya da betik kapalıysa yazılar okunur bir sayfa olarak kalır */
+.duz #film{height:auto!important;padding:7rem clamp(1.25rem,5vw,4.5rem) 4rem;background:linear-gradient(rgba(11,15,26,.72),rgba(11,15,26,.95)),#0b0f1a url(varlik/bina_yatay.webp) 60% 0/cover fixed;pointer-events:auto}.duz .soz>div{position:static;transform:none!important;opacity:1!important;visibility:visible!important;max-width:34rem;padding:1.6rem 0}.duz .soz>div::before,.duz .ad,.duz #ok,.duz #yuk,.duz #tuval,.duz #ses{display:none}.duz .soz :is(h2,p){color:#f4efe6!important;text-shadow:none!important}

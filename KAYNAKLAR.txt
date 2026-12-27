@@ -1,0 +1,13 @@
+Hareket Uygarlığı tanıtım sitesinde kullanılan kaynaklar
+
+Görüntü
+- Sahne resimleri ve kısa videolar yapay zekâ görüntü araçlarıyla (Google Gemini) bu site için üretildi, sonra düzenlenip canlandırıldı. İnsanlar hayalîdir.
+- Ampul, geçişler ve ışık bu site için three.js ile çizildi (MIT, three.js authors).
+- Telefon ekranları oyunun kendisinden alındı.
+
+Ses
+- Doğa, eşya ve adım sesleri: earshot ile üretildi (MIT, (c) 2026 Leon Lin).
+- Müzik, ampul uğultusu ve taş sesleri bu site için hesaplanarak yapıldı.
+
+Yazı tipleri
+- Cormorant Garamond, Young Serif ve Figtree, SIL Open Font License 1.1.
